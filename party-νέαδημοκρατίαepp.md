@@ -10,7 +10,17 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 29.6% | 27.5–31.5% | 26.9–32.1% | 26.4–32.7% | 25.4–33.7% |
+| N/A | [Poll Average](average.html) | 29.8% | 27.7–31.8% | 26.9–32.4% | 26.3–32.9% | 25.0–33.9% |
+| [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 30.2% | 28.2–32.3% | 27.6–32.9% | 27.1–33.4% | 26.2–34.4% |
+| [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 29.5% | 27.7–31.3% | 27.2–31.8% | 26.8–32.3% | 26.0–33.2% |
+| [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 27.7% | 25.8–29.7% | 25.2–30.3% | 24.8–30.8% | 23.9–31.7% |
+| [11–14 November 2026](2026-11-14-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 30.3% | 28.5–32.3% | 27.9–32.8% | 27.5–33.3% | 26.6–34.2% |
+| [10–13 November 2026](2026-11-13-OpinionPoll.html) | Opinion Poll <br> Action 24 | 30.1% | 28.1–32.1% | 27.5–32.7% | 27.1–33.2% | 26.1–34.2% |
+| [9–11 November 2026](2026-11-11-Marc.html) | Marc <br> ANT1 | 30.5% | 28.8–32.2% | 28.3–32.7% | 27.9–33.1% | 27.2–33.9% |
+| [6–9 November 2026](2026-11-09-RealPolls.html) | Real Polls <br> Protagon | 30.3% | 28.7–32.0% | 28.2–32.5% | 27.8–32.9% | 27.1–33.7% |
+| [5–7 November 2026](2026-11-07-Interview.html) | Interview <br> Political | 29.3% | 28.2–30.5% | 27.9–30.8% | 27.6–31.1% | 27.1–31.7% |
+| [22–30 October 2026](2026-10-30-Alco.html) | Alco <br> Alpha TV | 27.8% | 25.9–29.9% | 25.4–30.5% | 24.9–31.0% | 24.0–31.9% |
+| [22–25 October 2026](2026-10-25-Interview.html) | Interview <br> Politic | 30.1% | 29.1–31.2% | 28.8–31.5% | 28.5–31.8% | 28.0–32.3% |
 | [17–20 October 2026](2026-10-20-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 29.7% | 27.9–31.7% | 27.4–32.2% | 26.9–32.7% | 26.1–33.6% |
 | [14–20 October 2026](2026-10-20-MetronAnalysis.html) | Metron Analysis <br> Mega | 30.0% | 28.3–31.9% | 27.8–32.4% | 27.4–32.8% | 26.5–33.7% |
 | [16–19 October 2026](2026-10-19-GPO.html) | GPO <br> iefimerida.gr | 29.4% | 27.4–31.4% | 26.9–32.0% | 26.4–32.5% | 25.5–33.5% |
@@ -290,17 +300,17 @@ The following table shows the probability mass function per percentage block of 
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0% | 100% |  |
-| 23.5–24.5% | 0.1% | 100% |  |
-| 24.5–25.5% | 0.5% | 99.9% |  |
-| 25.5–26.5% | 2% | 99.4% |  |
-| 26.5–27.5% | 7% | 97% |  |
-| 27.5–28.5% | 15% | 90% |  |
-| 28.5–29.5% | 24% | 75% |  |
-| 29.5–30.5% | 25% | 50% | Median |
-| 30.5–31.5% | 16% | 26% |  |
-| 31.5–32.5% | 7% | 10% |  |
-| 32.5–33.5% | 2% | 3% |  |
-| 33.5–34.5% | 0.5% | 0.6% |  |
+| 23.5–24.5% | 0.2% | 100% |  |
+| 24.5–25.5% | 0.8% | 99.8% |  |
+| 25.5–26.5% | 2% | 99.0% |  |
+| 26.5–27.5% | 6% | 97% |  |
+| 27.5–28.5% | 12% | 91% |  |
+| 28.5–29.5% | 23% | 79% |  |
+| 29.5–30.5% | 25% | 56% | Median |
+| 30.5–31.5% | 18% | 31% |  |
+| 31.5–32.5% | 9% | 13% |  |
+| 32.5–33.5% | 3% | 4% |  |
+| 33.5–34.5% | 0.8% | 0.9% |  |
 | 34.5–35.5% | 0.1% | 0.1% |  |
 | 35.5–36.5% | 0% | 0% |  |
 
@@ -313,7 +323,17 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 7 | 6–7 | 6–7 | 6–7 | 5–7 |
+| N/A | [Poll Average](average.html) | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
+| [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 7 | 6–7 | 6–7 | 6–7 | 6–8 |
+| [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
+| [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 6 | 6 | 5–7 | 5–7 | 5–7 |
+| [11–14 November 2026](2026-11-14-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
+| [10–13 November 2026](2026-11-13-OpinionPoll.html) | Opinion Poll <br> Action 24 | 6 | 6–7 | 6–7 | 6–7 | 6–8 |
+| [9–11 November 2026](2026-11-11-Marc.html) | Marc <br> ANT1 | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
+| [6–9 November 2026](2026-11-09-RealPolls.html) | Real Polls <br> Protagon | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
+| [5–7 November 2026](2026-11-07-Interview.html) | Interview <br> Political | 6 | 6 | 6–7 | 6–7 | 6–7 |
+| [22–30 October 2026](2026-10-30-Alco.html) | Alco <br> Alpha TV | 6 | 6–7 | 6–7 | 5–7 | 5–7 |
+| [22–25 October 2026](2026-10-25-Interview.html) | Interview <br> Politic | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [17–20 October 2026](2026-10-20-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [14–20 October 2026](2026-10-20-MetronAnalysis.html) | Metron Analysis <br> Mega | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [16–19 October 2026](2026-10-19-GPO.html) | GPO <br> iefimerida.gr | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
@@ -576,10 +596,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0.5% | 100% |  |
-| 6 | 47% | 99.5% |  |
-| 7 | 52% | 53% | Median |
-| 8 | 0.2% | 0.2% |  |
+| 5 | 0.8% | 100% |  |
+| 6 | 58% | 99.2% | Median |
+| 7 | 41% | 42% |  |
+| 8 | 0.3% | 0.3% |  |
 | 9 | 0% | 0% |  |
 
 

@@ -10,7 +10,17 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 0.6% | 0.4–1.2% | 0.3–1.3% | 0.3–1.5% | 0.2–1.7% |
+| N/A | [Poll Average](average.html) | 0.6% | 0.1–1.0% | 0.1–1.1% | 0.1–1.2% | 0.0–1.5% |
+| [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 0.6% | 0.4–1.1% | 0.3–1.3% | 0.3–1.4% | 0.2–1.7% |
+| [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 0.0% | N/A | N/A | N/A | N/A |
+| [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 0.0% | N/A | N/A | N/A | N/A |
+| [11–14 November 2026](2026-11-14-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 0.0% | N/A | N/A | N/A | N/A |
+| [10–13 November 2026](2026-11-13-OpinionPoll.html) | Opinion Poll <br> Action 24 | 0.0% | N/A | N/A | N/A | N/A |
+| [9–11 November 2026](2026-11-11-Marc.html) | Marc <br> ANT1 | 0.0% | N/A | N/A | N/A | N/A |
+| [6–9 November 2026](2026-11-09-RealPolls.html) | Real Polls <br> Protagon | 0.2% | 0.1–0.4% | 0.1–0.5% | 0.0–0.6% | 0.0–0.7% |
+| [5–7 November 2026](2026-11-07-Interview.html) | Interview <br> Political | 0.8% | 0.6–1.1% | 0.5–1.1% | 0.5–1.2% | 0.4–1.3% |
+| [22–30 October 2026](2026-10-30-Alco.html) | Alco <br> Alpha TV | 0.0% | N/A | N/A | N/A | N/A |
+| [22–25 October 2026](2026-10-25-Interview.html) | Interview <br> Politic | 0.6% | 0.4–0.8% | 0.4–0.8% | 0.3–0.9% | 0.3–1.0% |
 | [17–20 October 2026](2026-10-20-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV | 0.0% | N/A | N/A | N/A | N/A |
 | [14–20 October 2026](2026-10-20-MetronAnalysis.html) | Metron Analysis <br> Mega | 0.0% | N/A | N/A | N/A | N/A |
 | [16–19 October 2026](2026-10-19-GPO.html) | GPO <br> iefimerida.gr | 0.0% | N/A | N/A | N/A | N/A |
@@ -266,9 +276,9 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 39% | 100% | Last Result |
-| 0.5–1.5% | 59% | 61% | Median |
-| 1.5–2.5% | 2% | 2% |  |
+| 0.0–0.5% | 44% | 100% | Last Result |
+| 0.5–1.5% | 56% | 56% | Median |
+| 1.5–2.5% | 0.4% | 0.4% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
 
@@ -281,6 +291,16 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 0 | 0 | 0 | 0 | 0 |
+| [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega |  |  |  |  |  |
+| [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr |  |  |  |  |  |
+| [11–14 November 2026](2026-11-14-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV |  |  |  |  |  |
+| [10–13 November 2026](2026-11-13-OpinionPoll.html) | Opinion Poll <br> Action 24 |  |  |  |  |  |
+| [9–11 November 2026](2026-11-11-Marc.html) | Marc <br> ANT1 |  |  |  |  |  |
+| [6–9 November 2026](2026-11-09-RealPolls.html) | Real Polls <br> Protagon | 0 | 0 | 0 | 0 | 0 |
+| [5–7 November 2026](2026-11-07-Interview.html) | Interview <br> Political | 0 | 0 | 0 | 0 | 0 |
+| [22–30 October 2026](2026-10-30-Alco.html) | Alco <br> Alpha TV |  |  |  |  |  |
+| [22–25 October 2026](2026-10-25-Interview.html) | Interview <br> Politic | 0 | 0 | 0 | 0 | 0 |
 | [17–20 October 2026](2026-10-20-PulseRC.html) | Pulse RC <br> ΣΚΑΪ TV |  |  |  |  |  |
 | [14–20 October 2026](2026-10-20-MetronAnalysis.html) | Metron Analysis <br> Mega |  |  |  |  |  |
 | [16–19 October 2026](2026-10-19-GPO.html) | GPO <br> iefimerida.gr |  |  |  |  |  |
