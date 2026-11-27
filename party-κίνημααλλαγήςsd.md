@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.9% | 11.2–14.7% | 10.8–15.1% | 10.5–15.4% | 9.8–16.1% |
+| N/A | [Poll Average](average.html) | 12.9% | 11.2–14.6% | 10.8–15.0% | 10.5–15.3% | 9.8–16.0% |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 14.3% | 13.5–15.2% | 13.3–15.5% | 13.1–15.7% | 12.7–16.1% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 12.9% | 11.5–14.5% | 11.1–15.0% | 10.8–15.4% | 10.1–16.2% |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 13.3% | 12.1–14.8% | 11.7–15.2% | 11.4–15.5% | 10.8–16.2% |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 13.2% | 11.8–14.8% | 11.4–15.2% | 11.1–15.6% | 10.4–16.4% |
@@ -289,10 +290,10 @@ The following table shows the probability mass function per percentage block of 
 | 9.5–10.5% | 3% | 99.8% |  |
 | 10.5–11.5% | 12% | 97% |  |
 | 11.5–12.5% | 24% | 85% |  |
-| 12.5–13.5% | 27% | 60% | Median |
-| 13.5–14.5% | 21% | 33% |  |
-| 14.5–15.5% | 10% | 12% |  |
-| 15.5–16.5% | 2% | 2% |  |
+| 12.5–13.5% | 28% | 60% | Median |
+| 13.5–14.5% | 22% | 33% |  |
+| 14.5–15.5% | 9% | 11% |  |
+| 15.5–16.5% | 1.4% | 2% |  |
 | 16.5–17.5% | 0.1% | 0.1% |  |
 | 17.5–18.5% | 0% | 0% |  |
 
@@ -306,6 +307,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 3 | 3 | 3 | 3 | 3–4 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 3 | 3 | 3 | 2–3 | 2–4 |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 3 | 3 | 3 | 2–3 | 2–4 |

@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 29.8% | 27.7–31.8% | 26.9–32.4% | 26.3–32.9% | 25.0–33.9% |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 29.3% | 28.3–30.4% | 28.0–30.8% | 27.7–31.0% | 27.2–31.6% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 30.2% | 28.2–32.3% | 27.6–32.9% | 27.1–33.4% | 26.2–34.4% |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 29.5% | 27.7–31.3% | 27.2–31.8% | 26.8–32.3% | 26.0–33.2% |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 27.7% | 25.8–29.7% | 25.2–30.3% | 24.8–30.8% | 23.9–31.7% |
@@ -324,6 +325,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 7 | 6–7 | 6–7 | 6–7 | 6–8 |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 6 | 6 | 5–7 | 5–7 | 5–7 |
@@ -597,8 +599,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 0.8% | 100% |  |
-| 6 | 58% | 99.2% | Median |
-| 7 | 41% | 42% |  |
+| 6 | 55% | 99.2% | Median |
+| 7 | 44% | 44% |  |
 | 8 | 0.3% | 0.3% |  |
 | 9 | 0% | 0% |  |
 

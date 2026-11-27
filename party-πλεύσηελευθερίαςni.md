@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5.2% | 3.6–6.4% | 3.3–6.7% | 3.1–7.0% | 2.8–7.6% |
+| N/A | [Poll Average](average.html) | 5.2% | 3.7–6.4% | 3.3–6.7% | 3.2–7.0% | 2.9–7.6% |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 3.4% | 3.0–3.9% | 2.9–4.0% | 2.8–4.2% | 2.7–4.4% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 5.0% | 4.1–6.1% | 3.9–6.4% | 3.7–6.7% | 3.3–7.3% |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 5.2% | 4.4–6.1% | 4.2–6.4% | 4.0–6.7% | 3.6–7.2% |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 4.7% | 3.9–5.7% | 3.6–6.0% | 3.4–6.3% | 3.1–6.8% |
@@ -278,9 +279,9 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 0.1% | 100% |  |
-| 2.5–3.5% | 9% | 99.9% |  |
-| 3.5–4.5% | 16% | 91% |  |
+| 1.5–2.5% | 0% | 100% |  |
+| 2.5–3.5% | 8% | 100% |  |
+| 3.5–4.5% | 17% | 92% |  |
 | 4.5–5.5% | 38% | 75% | Median |
 | 5.5–6.5% | 30% | 36% |  |
 | 6.5–7.5% | 6% | 7% |  |
@@ -296,7 +297,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 1 | 1 | 1 | 1–2 | 0–2 |
+| N/A | [Poll Average](average.html) | 1 | 1 | 1 | 0–2 | 0–2 |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 1 | 1 | 1 | 1–2 | 1–2 |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 1 | 1 | 1 | 1 | 1–2 |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 1 | 1 | 1 | 1–2 | 0–2 |
@@ -564,8 +566,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.7% | 100% | Last Result |
-| 1 | 95% | 99.3% | Median |
+| 0 | 3% | 100% | Last Result |
+| 1 | 93% | 97% | Median |
 | 2 | 4% | 4% |  |
 | 3 | 0% | 0% |  |
 

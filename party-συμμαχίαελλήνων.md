@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3.9% | 3.1–5.5% | 2.9–6.1% | 2.7–6.5% | 2.3–7.1% |
+| N/A | [Poll Average](average.html) | 4.0% | 3.1–5.5% | 2.9–6.1% | 2.7–6.5% | 2.3–7.1% |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 3.7% | 3.3–4.2% | 3.2–4.4% | 3.1–4.5% | 2.9–4.7% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 3.4% | 2.7–4.4% | 2.5–4.6% | 2.4–4.9% | 2.1–5.4% |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 3.3% | 2.7–4.1% | 2.5–4.3% | 2.4–4.5% | 2.1–5.0% |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 4.0% | 3.2–5.0% | 3.0–5.2% | 2.9–5.5% | 2.5–6.0% |
@@ -279,8 +280,8 @@ The following table shows the probability mass function per percentage block of 
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 2% | 100% |  |
-| 2.5–3.5% | 28% | 98% |  |
-| 3.5–4.5% | 45% | 71% | Median |
+| 2.5–3.5% | 26% | 98% |  |
+| 3.5–4.5% | 46% | 73% | Median |
 | 4.5–5.5% | 16% | 26% |  |
 | 5.5–6.5% | 8% | 10% |  |
 | 6.5–7.5% | 2% | 2% |  |
@@ -297,6 +298,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 1 | 0–2 | 0–2 | 0–2 |
+| [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 1 | 1 | 1 | 1 | 0–1 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [13–17 November 2026](2026-11-17-Alco.html) | Alco <br> flash.gr | 1 | 1 | 1 | 1 | 0–1 |
