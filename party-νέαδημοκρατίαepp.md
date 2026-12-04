@@ -10,8 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 29.8% | 27.7–31.8% | 26.9–32.4% | 26.3–32.9% | 25.0–33.9% |
-| [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 32.1% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 30.0% | 27.8–32.3% | 27.1–33.0% | 26.4–33.6% | 25.1–34.9% |
+| [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 32.1% | 30.1–34.1% | 29.6–34.7% | 29.1–35.2% | 28.2–36.2% |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 29.3% | 28.3–30.4% | 28.0–30.8% | 27.7–31.0% | 27.2–31.6% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 30.2% | 28.2–32.3% | 27.6–32.9% | 27.1–33.4% | 26.2–34.4% |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 29.5% | 27.7–31.3% | 27.2–31.8% | 26.8–32.3% | 26.0–33.2% |
@@ -303,18 +303,19 @@ The following table shows the probability mass function per percentage block of 
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0% | 100% |  |
 | 23.5–24.5% | 0.2% | 100% |  |
-| 24.5–25.5% | 0.8% | 99.8% |  |
-| 25.5–26.5% | 2% | 99.0% |  |
-| 26.5–27.5% | 6% | 97% |  |
-| 27.5–28.5% | 12% | 91% |  |
-| 28.5–29.5% | 23% | 79% |  |
-| 29.5–30.5% | 25% | 56% | Median |
-| 30.5–31.5% | 18% | 31% |  |
-| 31.5–32.5% | 9% | 13% |  |
-| 32.5–33.5% | 3% | 4% |  |
-| 33.5–34.5% | 0.8% | 0.9% |  |
-| 34.5–35.5% | 0.1% | 0.1% |  |
-| 35.5–36.5% | 0% | 0% |  |
+| 24.5–25.5% | 0.7% | 99.8% |  |
+| 25.5–26.5% | 2% | 99.1% |  |
+| 26.5–27.5% | 5% | 97% |  |
+| 27.5–28.5% | 11% | 92% |  |
+| 28.5–29.5% | 21% | 81% |  |
+| 29.5–30.5% | 23% | 60% | Median |
+| 30.5–31.5% | 18% | 37% |  |
+| 31.5–32.5% | 11% | 19% |  |
+| 32.5–33.5% | 5% | 8% |  |
+| 33.5–34.5% | 2% | 3% |  |
+| 34.5–35.5% | 0.6% | 0.8% |  |
+| 35.5–36.5% | 0.2% | 0.2% |  |
+| 36.5–37.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -325,8 +326,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
-| [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr |  |  |  |  |  |
+| N/A | [Poll Average](average.html) | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
+| [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 7 | 7 | 7–8 | 6–8 | 6–8 |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 7 | 6–7 | 6–7 | 6–7 | 6–8 |
 | [11–17 November 2026](2026-11-17-MetronAnalysis.html) | Metron Analysis <br> Mega | 7 | 6–7 | 6–7 | 6–7 | 6–7 |
@@ -600,10 +601,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0.8% | 100% |  |
-| 6 | 55% | 99.2% | Median |
-| 7 | 44% | 44% |  |
-| 8 | 0.3% | 0.3% |  |
+| 5 | 0.7% | 100% |  |
+| 6 | 49% | 99.3% | Median |
+| 7 | 49% | 50% |  |
+| 8 | 0.8% | 0.8% |  |
 | 9 | 0% | 0% |  |
 
 
