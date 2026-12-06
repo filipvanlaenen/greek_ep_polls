@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 6.7% | 5.6–8.2% | 5.3–8.7% | 5.0–9.2% | 4.5–10.1% |
+| N/A | [Poll Average](average.html) | 6.7% | 5.6–8.2% | 5.3–8.7% | 5.1–9.1% | 4.6–10.0% |
+| [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 7.3% | 6.5–8.2% | 6.3–8.4% | 6.1–8.6% | 5.8–9.1% |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 5.8% | 4.9–7.0% | 4.7–7.3% | 4.5–7.6% | 4.1–8.2% |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 6.3% | 5.7–6.9% | 5.6–7.1% | 5.5–7.2% | 5.2–7.5% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 6.8% | 5.8–8.1% | 5.5–8.4% | 5.3–8.7% | 4.8–9.4% |
@@ -283,13 +284,13 @@ The following table shows the probability mass function per percentage block of 
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0.5% | 100% |  |
-| 4.5–5.5% | 9% | 99.5% |  |
-| 5.5–6.5% | 36% | 91% |  |
-| 6.5–7.5% | 33% | 54% | Median |
-| 7.5–8.5% | 15% | 21% |  |
+| 4.5–5.5% | 8% | 99.5% |  |
+| 5.5–6.5% | 34% | 92% |  |
+| 6.5–7.5% | 35% | 58% | Median |
+| 7.5–8.5% | 17% | 23% |  |
 | 8.5–9.5% | 5% | 6% |  |
-| 9.5–10.5% | 1.2% | 1.4% |  |
-| 10.5–11.5% | 0.2% | 0.2% |  |
+| 9.5–10.5% | 1.1% | 1.2% |  |
+| 10.5–11.5% | 0.1% | 0.2% |  |
 | 11.5–12.5% | 0% | 0% |  |
 
 
@@ -302,6 +303,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
@@ -572,8 +574,8 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 52% | 100% | Median |
-| 2 | 48% | 48% |  |
+| 1 | 53% | 100% | Median |
+| 2 | 47% | 47% |  |
 | 3 | 0.1% | 0.1% |  |
 | 4 | 0% | 0% |  |
 

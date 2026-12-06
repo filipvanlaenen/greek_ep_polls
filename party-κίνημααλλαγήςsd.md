@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.8% | 11.1–14.5% | 10.7–14.9% | 10.3–15.3% | 9.7–16.0% |
+| N/A | [Poll Average](average.html) | 12.8% | 11.1–14.5% | 10.7–14.9% | 10.4–15.2% | 9.7–15.9% |
+| [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 13.2% | 12.2–14.3% | 11.9–14.6% | 11.6–14.9% | 11.2–15.5% |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 11.7% | 10.4–13.2% | 10.0–13.6% | 9.7–13.9% | 9.1–14.7% |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 14.3% | 13.5–15.2% | 13.3–15.5% | 13.1–15.7% | 12.7–16.1% |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 12.9% | 11.5–14.5% | 11.1–15.0% | 10.8–15.4% | 10.1–16.2% |
@@ -287,14 +288,14 @@ The following table shows the probability mass function per percentage block of 
 | 5.5–6.5% | 0% | 100% |  |
 | 6.5–7.5% | 0% | 100% |  |
 | 7.5–8.5% | 0% | 100% |  |
-| 8.5–9.5% | 0.4% | 100% |  |
-| 9.5–10.5% | 4% | 99.6% |  |
-| 10.5–11.5% | 14% | 96% |  |
-| 11.5–12.5% | 25% | 82% |  |
-| 12.5–13.5% | 27% | 56% | Median |
-| 13.5–14.5% | 20% | 29% |  |
-| 14.5–15.5% | 8% | 10% |  |
-| 15.5–16.5% | 1.2% | 1.3% |  |
+| 8.5–9.5% | 0.3% | 100% |  |
+| 9.5–10.5% | 3% | 99.7% |  |
+| 10.5–11.5% | 13% | 96% |  |
+| 11.5–12.5% | 25% | 83% |  |
+| 12.5–13.5% | 28% | 58% | Median |
+| 13.5–14.5% | 21% | 30% |  |
+| 14.5–15.5% | 8% | 9% |  |
+| 15.5–16.5% | 1.1% | 1.2% |  |
 | 16.5–17.5% | 0.1% | 0.1% |  |
 | 17.5–18.5% | 0% | 0% |  |
 
@@ -308,6 +309,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
+| [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 3 | 3 | 3 | 3 | 3–4 |
 | [13–19 November 2026](2026-11-19-PalmosAnalysis.html) | Palmos Analysis <br> Ελεύθερος Τύπος | 3 | 2–3 | 2–3 | 2–3 | 2–4 |
