@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/greek_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Fri, 04 Dec 2026 20:58:21 +0100</pubDate>
+    <pubDate>Sun, 06 Dec 2026 11:50:17 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by MRB for real.gr, 20–27 November 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Πλεύση Ελευθερίας (NI): 1 seats&lt;/li&gt;&lt;li&gt;Συνασπισμός Ριζοσπαστικής Αριστεράς (GUE/NGL): 0–1 seats&lt;/li&gt;&lt;li&gt;Φωνή Λογικής (PfE): 0–1 seats&lt;/li&gt;&lt;li&gt;Ελπίδα για την Δημοκρατία (*): 0–1 seats&lt;/li&gt;&lt;li&gt;Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής (GUE/NGL): 0–1 seats&lt;/li&gt;&lt;li&gt;Συμμαχία Ελλήνων (*): 0–1 seats&lt;/li&gt;&lt;li&gt;Ελληνική Λύση (ECR): 1–2 seats&lt;/li&gt;&lt;li&gt;Δημοκράτες–Προοδευτικό Κέντρο (RE): 0 seats&lt;/li&gt;&lt;li&gt;Ελληνική Αριστερή Συμπαράταξη (*): 3–4 seats&lt;/li&gt;&lt;li&gt;Κομμουνιστικό Κόμμα Ελλάδας (NI): 1–2 seats&lt;/li&gt;&lt;li&gt;Κίνημα Αλλαγής (S&amp;amp;D): 2–3 seats&lt;/li&gt;&lt;li&gt;Νέα Δημοκρατία (EPP): 6–7 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB-seats.png"
+        length="340807"
+        type="image/png"/>
+      <pubDate>Sun, 06 Dec 2026 11:50:17 +0100</pubDate>
+      <dc:date>2026-12-06T11:50:17.701142+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by MRB for real.gr, 20–27 November 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB-coalitions-seats.png"
+        length="258663"
+        type="image/png"/>
+      <pubDate>Sun, 06 Dec 2026 11:50:17 +0100</pubDate>
+      <dc:date>2026-12-06T11:50:17.701142+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by MRB for real.gr, 20–27 November 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Πλεύση Ελευθερίας (NI): 3.9–6.0%&lt;/li&gt;&lt;li&gt;Συνασπισμός Ριζοσπαστικής Αριστεράς (GUE/NGL): 1.9–3.4%&lt;/li&gt;&lt;li&gt;Φωνή Λογικής (PfE): 2.7–4.5%&lt;/li&gt;&lt;li&gt;Ελπίδα για την Δημοκρατία (*): 2.7–4.5%&lt;/li&gt;&lt;li&gt;Μέτωπο Ευρωπαϊκής Ρεαλιστικής Ανυπακοής (GUE/NGL): 2.6–4.4%&lt;/li&gt;&lt;li&gt;Συμμαχία Ελλήνων (*): 3.0–4.9%&lt;/li&gt;&lt;li&gt;Ελληνική Λύση (ECR): 7.0–9.7%&lt;/li&gt;&lt;li&gt;Δημοκράτες–Προοδευτικό Κέντρο (RE): 0.8–1.9%&lt;/li&gt;&lt;li&gt;Ελληνική Αριστερή Συμπαράταξη (*): 14.2–17.7%&lt;/li&gt;&lt;li&gt;Κομμουνιστικό Κόμμα Ελλάδας (NI): 6.1–8.6%&lt;/li&gt;&lt;li&gt;Κίνημα Αλλαγής (S&amp;amp;D): 11.6–14.9%&lt;/li&gt;&lt;li&gt;Νέα Δημοκρατία (EPP): 26.4–30.8%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/greek_ep_polls/2026-11-27-MRB.png"
+        length="395097"
+        type="image/png"/>
+      <pubDate>Sun, 06 Dec 2026 11:50:17 +0100</pubDate>
+      <dc:date>2026-12-06T11:50:17.701142+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Veritable Polls for tomanifesto.gr, 16–26 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/greek_ep_polls/2026-11-26-VeritablePolls.html#seats</link>
@@ -939,6 +969,6 @@
       <pubDate>Sun, 18 Oct 2026 18:37:17 +0200</pubDate>
       <dc:date>2026-10-18T18:37:17.806087+02:00</dc:date>
     </item>
-    <dc:date>2026-12-04T20:58:21.695162+01:00</dc:date>
+    <dc:date>2026-12-06T11:50:17.701142+01:00</dc:date>
   </channel>
 </rss>
