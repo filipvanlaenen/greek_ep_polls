@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1.0% | 0.5–2.0% | 0.4–2.2% | 0.3–2.3% | 0.2–2.5% |
+| [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 0.0% | N/A | N/A | N/A | N/A |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 1.2% | 0.9–1.6% | 0.8–1.8% | 0.8–1.9% | 0.7–2.1% |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 0.0% | N/A | N/A | N/A | N/A |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 2.0% | 1.7–2.3% | 1.6–2.5% | 1.5–2.5% | 1.4–2.7% |
@@ -295,6 +296,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr |  |  |  |  |  |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 0 | 0 | 0 | 0 | 0 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr |  |  |  |  |  |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 0 | 0 | 0 | 0 | 0 |

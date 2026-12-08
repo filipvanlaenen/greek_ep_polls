@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 29.8% | 27.7–32.2% | 27.0–32.9% | 26.4–33.6% | 25.2–34.8% |
+| N/A | [Poll Average](average.html) | 29.7% | 27.5–32.1% | 26.8–32.8% | 26.3–33.5% | 25.1–34.7% |
+| [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 28.4% | 26.6–30.3% | 26.1–30.8% | 25.7–31.3% | 24.8–32.2% |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 28.6% | 27.2–30.0% | 26.8–30.5% | 26.4–30.8% | 25.8–31.5% |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 32.1% | 30.1–34.1% | 29.6–34.7% | 29.1–35.2% | 28.2–36.2% |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 29.3% | 28.3–30.4% | 28.0–30.8% | 27.7–31.0% | 27.2–31.6% |
@@ -304,18 +305,18 @@ The following table shows the probability mass function per percentage block of 
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0% | 100% |  |
 | 23.5–24.5% | 0.2% | 100% |  |
-| 24.5–25.5% | 0.7% | 99.8% |  |
-| 25.5–26.5% | 2% | 99.2% |  |
-| 26.5–27.5% | 6% | 97% |  |
-| 27.5–28.5% | 13% | 91% |  |
-| 28.5–29.5% | 22% | 78% |  |
-| 29.5–30.5% | 22% | 56% | Median |
-| 30.5–31.5% | 17% | 34% |  |
-| 31.5–32.5% | 10% | 17% |  |
-| 32.5–33.5% | 5% | 7% |  |
-| 33.5–34.5% | 2% | 3% |  |
-| 34.5–35.5% | 0.6% | 0.7% |  |
-| 35.5–36.5% | 0.1% | 0.2% |  |
+| 24.5–25.5% | 0.8% | 99.8% |  |
+| 25.5–26.5% | 3% | 99.1% |  |
+| 26.5–27.5% | 7% | 96% |  |
+| 27.5–28.5% | 14% | 89% |  |
+| 28.5–29.5% | 22% | 75% |  |
+| 29.5–30.5% | 22% | 53% | Median |
+| 30.5–31.5% | 16% | 31% |  |
+| 31.5–32.5% | 9% | 16% |  |
+| 32.5–33.5% | 4% | 6% |  |
+| 33.5–34.5% | 2% | 2% |  |
+| 34.5–35.5% | 0.5% | 0.6% |  |
+| 35.5–36.5% | 0.1% | 0.1% |  |
 | 36.5–37.5% | 0% | 0% |  |
 
 
@@ -328,6 +329,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 6 | 6–7 | 6–7 | 6–7 | 5–8 |
+| [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 6 | 6 | 5–7 | 5–7 | 5–7 |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 6 | 6 | 6–7 | 6–7 | 5–7 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 7 | 7 | 7–8 | 6–8 | 6–8 |
 | [18–22 November 2026](2026-11-22-Interview.html) | Interview <br> Politic | 6 | 6–7 | 6–7 | 6–7 | 6–7 |
@@ -603,10 +605,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0.7% | 100% |  |
-| 6 | 54% | 99.3% | Median |
-| 7 | 45% | 46% |  |
-| 8 | 0.8% | 0.8% |  |
+| 5 | 1.4% | 100% |  |
+| 6 | 56% | 98.6% | Median |
+| 7 | 41% | 42% |  |
+| 8 | 0.7% | 0.7% |  |
 | 9 | 0% | 0% |  |
 
 
