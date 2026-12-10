@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4.0% | 3.1–5.6% | 2.9–6.3% | 2.6–6.8% | 2.2–7.6% |
+| N/A | [Poll Average](average.html) | 4.0% | 3.1–5.6% | 2.9–6.3% | 2.7–6.8% | 2.3–7.6% |
+| [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 3.2% | 2.5–4.1% | 2.3–4.3% | 2.2–4.6% | 1.9–5.0% |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 6.3% | 5.4–7.4% | 5.1–7.7% | 4.9–8.0% | 4.5–8.5% |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 3.5% | 3.0–4.2% | 2.9–4.4% | 2.7–4.5% | 2.5–4.8% |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 3.8% | 3.1–4.8% | 2.9–5.0% | 2.7–5.3% | 2.4–5.8% |
@@ -282,10 +283,10 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 2% | 100% |  |
-| 2.5–3.5% | 24% | 98% |  |
-| 3.5–4.5% | 45% | 74% | Median |
-| 4.5–5.5% | 17% | 28% |  |
+| 1.5–2.5% | 1.3% | 100% |  |
+| 2.5–3.5% | 24% | 98.7% |  |
+| 3.5–4.5% | 46% | 74% | Median |
+| 4.5–5.5% | 18% | 28% |  |
 | 5.5–6.5% | 7% | 11% |  |
 | 6.5–7.5% | 3% | 4% |  |
 | 7.5–8.5% | 0.6% | 0.6% |  |
@@ -301,6 +302,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 1 | 0–1 | 0–1 | 0–2 |
+| [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 1 | 1 | 1 | 0–1 | 0–1 |
@@ -572,8 +574,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 7% | 100% | Last Result |
-| 1 | 91% | 93% | Median |
+| 0 | 5% | 100% | Last Result |
+| 1 | 93% | 95% | Median |
 | 2 | 2% | 2% |  |
 | 3 | 0% | 0% |  |
 
