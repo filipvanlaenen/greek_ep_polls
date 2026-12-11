@@ -315,7 +315,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
-| [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 3 | 3–4 | 3–4 | 3–5 | 3–5 |
+| [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 4 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 3 | 3–4 | 3–4 | 3–4 | 3–4 |
 | [16–26 November 2026](2026-11-26-VeritablePolls.html) | Veritable Polls <br> tomanifesto.gr | 3 | 3 | 3 | 3 | 2–4 |
@@ -590,8 +590,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0.2% | 100% |  |
-| 3 | 68% | 99.8% | Median |
-| 4 | 32% | 32% |  |
+| 3 | 63% | 99.8% | Median |
+| 4 | 36% | 37% |  |
 | 5 | 0.2% | 0.2% |  |
 | 6 | 0% | 0% |  |
 
