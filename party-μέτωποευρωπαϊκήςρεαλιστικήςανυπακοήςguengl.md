@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3.1% | 2.2–4.2% | 2.0–4.6% | 1.8–4.9% | 1.5–5.4% |
+| N/A | [Poll Average](average.html) | 3.1% | 2.2–4.2% | 2.0–4.5% | 1.8–4.8% | 1.5–5.4% |
+| [7–9 December 2026](2026-12-09-GPO.html) | GPO <br> Star TV | 2.7% | 2.2–3.5% | 2.0–3.7% | 1.9–3.9% | 1.7–4.3% |
+| [2–5 December 2026](2026-12-05-Interview.html) | Interview <br> Political.gr | 3.7% | 3.3–4.2% | 3.2–4.3% | 3.1–4.5% | 2.9–4.7% |
 | [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 2.7% | 2.1–3.6% | 1.9–3.8% | 1.8–4.0% | 1.6–4.5% |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 3.4% | 2.8–4.3% | 2.6–4.5% | 2.5–4.8% | 2.2–5.2% |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 3.4% | 2.9–4.0% | 2.7–4.2% | 2.6–4.4% | 2.4–4.7% |
@@ -283,9 +285,9 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0.8% | 100% |  |
-| 1.5–2.5% | 21% | 99.2% |  |
-| 2.5–3.5% | 49% | 78% | Median |
-| 3.5–4.5% | 25% | 30% |  |
+| 1.5–2.5% | 22% | 99.2% |  |
+| 2.5–3.5% | 46% | 78% | Median |
+| 3.5–4.5% | 27% | 32% |  |
 | 4.5–5.5% | 5% | 5% |  |
 | 5.5–6.5% | 0.3% | 0.3% |  |
 | 6.5–7.5% | 0% | 0% |  |
@@ -300,6 +302,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
+| [7–9 December 2026](2026-12-09-GPO.html) | GPO <br> Star TV | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| [2–5 December 2026](2026-12-05-Interview.html) | Interview <br> Political.gr | 1 | 1 | 1 | 1 | 0–1 |
 | [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -572,8 +576,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 40% | 100% | Last Result |
-| 1 | 60% | 60% | Median |
+| 0 | 43% | 100% | Last Result |
+| 1 | 57% | 57% | Median |
 | 2 | 0% | 0% |  |
 
 

@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 0.5% | 0.2–0.9% | 0.1–1.1% | 0.1–1.2% | 0.0–1.5% |
+| N/A | [Poll Average](average.html) | 0.6% | 0.2–1.0% | 0.1–1.1% | 0.1–1.2% | 0.0–1.5% |
+| [7–9 December 2026](2026-12-09-GPO.html) | GPO <br> Star TV | 0.0% | N/A | N/A | N/A | N/A |
+| [2–5 December 2026](2026-12-05-Interview.html) | Interview <br> Political.gr | 0.7% | 0.5–0.9% | 0.5–1.0% | 0.4–1.0% | 0.4–1.2% |
 | [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV | 0.0% | N/A | N/A | N/A | N/A |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr | 0.0% | N/A | N/A | N/A | N/A |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr | 0.0% | N/A | N/A | N/A | N/A |
@@ -281,8 +283,8 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 52% | 100% | Last Result |
-| 0.5–1.5% | 47% | 48% | Median |
+| 0.0–0.5% | 45% | 100% | Last Result |
+| 0.5–1.5% | 55% | 55% | Median |
 | 1.5–2.5% | 0.4% | 0.4% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
@@ -296,6 +298,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [7–9 December 2026](2026-12-09-GPO.html) | GPO <br> Star TV |  |  |  |  |  |
+| [2–5 December 2026](2026-12-05-Interview.html) | Interview <br> Political.gr | 0 | 0 | 0 | 0 | 0 |
 | [1–5 December 2026](2026-12-05-Alco.html) | Alco <br> Alpha TV |  |  |  |  |  |
 | [25 November–2 December 2026](2026-12-02-Prorata.html) | Prorata <br> efsyn.gr |  |  |  |  |  |
 | [20–27 November 2026](2026-11-27-MRB.html) | MRB <br> real.gr |  |  |  |  |  |
